@@ -3,7 +3,7 @@
 An index of guides from [Hanok Days](https://hanokdays.com) — English-language Korea travel information,
 checked against Korean-language sources (official notices, reservation systems, operator sites).
 
-> Last updated: 2026-11-28 — 107 guides
+> Last updated: 2026-12-04 — 107 guides
 
 ## Before You Go
 
@@ -129,7 +129,7 @@ The island: reservations, buses, and what closes when.
   Coin noraebang, standard rooms, and what the licence actually permits — including the minors' curfew exception that English guides say does not exist.
 
 - **[Gayo Daejeon and Korea's Year-End K-pop Shows: Can You Actually Attend?](https://hanokdays.com/posts/korea-year-end-music-festivals/)**
-  Korea's year-end K-pop shows fill their seats by free lottery, and in 2025 none of them was held in Seoul. What it takes to get in — and to get home.
+  Korea's year-end K-pop shows fill their seats by lottery. In 2026 SBS is at KINTEX (24–25 Dec) and KBS at KBS Arena in Seoul (18 Dec). How to get in, and get home.
 
 - **[Gocheok Sky Dome vs KSPO Dome: Seats, Stations, and Getting Out](https://hanokdays.com/posts/seoul-kpop-concert-venues/)**
   Gocheok Sky Dome vs KSPO Dome: seat count, station access and exit routes for Seoul's two K-pop venues, compared from Seoul's own transit and venue pages.
