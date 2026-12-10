@@ -3,7 +3,7 @@
 An index of guides from [Hanok Days](https://hanokdays.com) — English-language Korea travel information,
 checked against Korean-language sources (official notices, reservation systems, operator sites).
 
-> Last updated: 2026-12-09 — 107 guides
+> Last updated: 2026-12-10 — 108 guides
 
 ## Before You Go
 
@@ -343,6 +343,9 @@ The island: reservations, buses, and what closes when.
 
 - **[Incheon Airport Layover: What You Can Do in 8, 12 or 24 Hours](https://hanokdays.com/posts/incheon-layover-guide/)**
   Layover at Incheon? See what fits in 8, 12 or 24 hours, which free airport tours run on which weekday, and why K-ETA decides whether you can leave.
+
+- **[Hiring a Car With a Driver in Korea: What Is Legal and How to Tell](https://hanokdays.com/posts/hire-car-with-driver-korea/)**
+  Hiring a car with a driver in Korea: the two lawful routes, the Article 34 exception for foreign renters, what plate letters show, and what to ask first.
 
 ---
 
