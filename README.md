@@ -3,7 +3,7 @@
 An index of guides from [Hanok Days](https://hanokdays.com) — English-language Korea travel information,
 checked against Korean-language sources (official notices, reservation systems, operator sites).
 
-> Last updated: 2026-12-10 — 108 guides
+> Last updated: 2026-12-11 — 108 guides
 
 ## Before You Go
 
