@@ -3,7 +3,7 @@
 An index of guides from [Hanok Days](https://hanokdays.com) — English-language Korea travel information,
 checked against Korean-language sources (official notices, reservation systems, operator sites).
 
-> Last updated: 2026-12-11 — 108 guides
+> Last updated: 2026-12-12 — 108 guides
 
 ## Before You Go
 
@@ -321,7 +321,7 @@ The island: reservations, buses, and what closes when.
   Hwacheon Ice Festival runs 9–31 Jan 2027. Which ice fishing route fits your date: online, walk-in, foreigner zone or tour. Fees are 2026 figures.
 
 - **[Vivaldi Park Snowy Land Without Skis: Shuttle, Tour or DIY?](https://hanokdays.com/posts/vivaldi-park-snowy-land-guide/)**
-  Snowy Land 2026-27 dates and fees are not out yet. Compare the official shuttle, Trazy tours and going solo for non-skiers, with 2025-26 values labeled.
+  Snowy Land 2026-27 dates and fees are not out yet. Official shuttle, guided day tour or public bus for non-skiers, with 2025-26 values clearly labeled.
 
 - **[Olive Young Best Sellers (Nov 2026): Official Top 10 vs the Blogs](https://hanokdays.com/posts/olive-young-best-sellers/)**
   Olive Young Global's official Top Orders list (checked 1 Nov 2026) is mostly sheet-mask sets and limited editions, compared with English must-buy lists.
