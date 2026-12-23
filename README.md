@@ -3,7 +3,7 @@
 An index of guides from [Hanok Days](https://hanokdays.com) — English-language Korea travel information,
 checked against Korean-language sources (official notices, reservation systems, operator sites).
 
-> Last updated: 2026-12-23 — 109 guides
+> Last updated: 2026-12-23 — 110 guides
 
 ## Before You Go
 
@@ -349,6 +349,9 @@ The island: reservations, buses, and what closes when.
 
 - **[What to Book Before Your Korea Trip, and When Booking Opens](https://hanokdays.com/posts/korea-what-to-book-before-trip/)**
   What to book before a Korea trip this winter, what you can skip, and the exact KST time each booking opens: KTX, K-ETA, DMZ, Hallasan, palaces.
+
+- **[Winter Day Trips from Seoul: Closing Days and Last Ferries](https://hanokdays.com/posts/winter-day-trips-from-seoul/)**
+  Winter day trips from Seoul, January-February 2027: when the DMZ and Hwaseong trolley close, Nami's last ferry, walk-up-only dates and Seollal.
 
 ---
 
