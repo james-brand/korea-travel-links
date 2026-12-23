@@ -318,7 +318,7 @@ The island: reservations, buses, and what closes when.
   New Year sunrise in Korea: no KTX reaches Jeongdongjin before sunrise, the 01:00 Seoul tour misses the midnight show, and Korail seats open 2 months ahead.
 
 - **[Hwacheon Ice Festival Tickets: Book Online, Walk In, or Tour?](https://hanokdays.com/posts/hwacheon-ice-festival-guide/)**
-  Hwacheon Ice Festival runs 9–31 Jan 2027. Which ice fishing route fits your date: online, walk-in, foreigner zone or tour. Fees are 2026 figures.
+  Hwacheon Ice Festival runs 9–31 Jan 2027. Foreigners pay the discount rate at regular zones; the foreigner zone is agency-only. Booking, fees, tours.
 
 - **[Vivaldi Park Snowy Land Without Skis: Shuttle, Tour or DIY?](https://hanokdays.com/posts/vivaldi-park-snowy-land-guide/)**
   Snowy Land 2026-27 dates and fees are not out yet. Official shuttle, guided day tour or public bus for non-skiers, with 2025-26 values clearly labeled.
