@@ -3,7 +3,7 @@
 An index of guides from [Hanok Days](https://hanokdays.com) — English-language Korea travel information,
 checked against Korean-language sources (official notices, reservation systems, operator sites).
 
-> Last updated: 2026-12-12 — 108 guides
+> Last updated: 2026-12-23 — 109 guides
 
 ## Before You Go
 
@@ -19,7 +19,7 @@ Visas, money, connectivity — the things to settle before you fly.
   Korea's drinking age is 19, but the real questions are which ID works, what sellers risk, and where no-drinking zones now apply, as of August 2026.
 
 - **[Do You Need a K-ETA for Korea? And Should You Get One Anyway?](https://hanokdays.com/posts/k-eta-korea-guide/)**
-  Many nationalities are temporarily exempt from Korea's K-ETA through 31 December 2026 — and the arrival card it saves you can now be filed online for free. Verified August 2026.
+  Many nationalities are temporarily exempt from Korea's K-ETA through 31 December 2027, after a November 2026 extension. Who is covered, and when paying still makes sense.
 
 - **[eSIM vs SIM vs Pocket WiFi in Korea: What the Affiliate Guides Won't Tell You](https://hanokdays.com/posts/korea-esim-sim-wifi/)**
   Most Korea eSIM guides won't name the network they sell. Verified pricing, network data, and phone-number rules — checked against official Korean sources.
@@ -131,8 +131,8 @@ The island: reservations, buses, and what closes when.
 - **[Gayo Daejeon and Korea's Year-End K-pop Shows: Can You Actually Attend?](https://hanokdays.com/posts/korea-year-end-music-festivals/)**
   Korea's year-end K-pop shows fill their seats by lottery. In 2026 SBS is at KINTEX (24–25 Dec) and KBS at KBS Arena in Seoul (18 Dec). How to get in, and get home.
 
-- **[Gocheok Sky Dome vs KSPO Dome: Seats, Stations, and Getting Out](https://hanokdays.com/posts/seoul-kpop-concert-venues/)**
-  Gocheok Sky Dome vs KSPO Dome: seat count, station access and exit routes for Seoul's two K-pop venues, compared from Seoul's own transit and venue pages.
+- **[Gocheok Sky Dome Seating Chart & KSPO Dome: Real Views by Zone](https://hanokdays.com/posts/seoul-kpop-concert-venues/)**
+  Gocheok Sky Dome seating chart and KSPO Dome zone guide: what each level really sees, the booking-screen floor-name trap, and which dome suits a visitor.
 
 - **[Gyeongbokgung Tickets: Free Days, Tuesday Closure, Hanbok Rule](https://hanokdays.com/posts/gyeongbokgung-guide/)**
   Gyeongbokgung costs 3,000 won, closes Tuesdays and is free only on the last Wednesday. Free hanbok entry has a written dress code that rejects some rentals.
@@ -144,7 +144,7 @@ The island: reservations, buses, and what closes when.
   What a jjimjilbang costs in Korea, whether you can sleep there overnight, why the night rate starts at 20:00, and the entry rules foreigners miss.
 
 - **[DMZ Tour from Seoul or On Your Own: What Your Date Decides](https://hanokdays.com/posts/dmz-tour-guide/)**
-  Can you go to the DMZ without a tour? Yes, on Paju's shuttle. What your date decides: Mondays, the Nov 23-30 Dora works, lift slots, the 14:30 cutoff.
+  Can you go to the DMZ without a tour? Yes, on Paju's shuttle. What your date decides: Mondays, January's walk-up-only rule, new 2027 fares, the 14:30 cutoff.
 
 - **[National Museum of Korea: Free Entry, New 2026 Hours, and What to See First](https://hanokdays.com/posts/national-museum-korea/)**
   The permanent galleries are still free, but the museum moved its hours in March 2026 and English travel sites still list the old ones. What's current.
@@ -159,7 +159,7 @@ The island: reservations, buses, and what closes when.
   Busan's seven beaches open on different 2026 dates, swim 09:00–18:00, and each district enforces the night ban differently. Haeundae runs to 15 September.
 
 - **[Busan Markets: Which Days Jagalchi, Gukje and Bupyeong Are Closed](https://hanokdays.com/posts/busan-markets-guide/)**
-  Jagalchi closes the 1st, 3rd and 5th Tuesdays — the fish market next door closes the other two. Gukje closes Sunday. Busan market hours, verified for 2026.
+  Jagalchi closes the 1st, 3rd and 5th Tuesdays — the fish market next door closes the other two. Gukje closes Sunday. Hours, what people paid, which market to pick.
 
 - **[Where to Stay in Busan: Access, and the Licence Check Nobody Mentions](https://hanokdays.com/posts/where-to-stay-in-busan/)**
   Busan's bases compared by what they reach — airport, KTX, ferry pier. Plus how to check a Korean guesthouse is actually licensed before you book.
@@ -263,8 +263,8 @@ The island: reservations, buses, and what closes when.
 - **[Luggage Delivery in Korea — Seoul, Busan, Gyeongju and Jeju Compared](https://hanokdays.com/posts/luggage-delivery-korea/)**
   Same-day luggage delivery between Seoul, Busan, Gyeongju and Jeju — drop-off deadlines, prices, and where two pages give different cutoffs (Sept 2026).
 
-- **[Everland Q-Pass and Tickets for Foreigners: Klook Sells Both](https://hanokdays.com/posts/everland-tickets-qpass-foreigners/)**
-  Foreigners can buy an Everland Q-Pass: Klook sells A and B Groups in English. Everland's own ABCD Calendar link returns an error. Both checked Sept 2026.
+- **[Everland Tickets for Foreigners: Prices, Discounts and Q-Pass](https://hanokdays.com/posts/everland-tickets-qpass-foreigners/)**
+  Everland ticket price for foreigners this winter: the 55,000 KRW list price, the lowest official fare, Klook vs KKday, and how Q-Pass really works.
 
 - **[Busan Fireworks Festival 2026: Tickets, Hotels, and Getting Out of Gwangalli](https://hanokdays.com/posts/busan-fireworks-festival-guide/)**
   Busan's fireworks festival sells tickets through five Korean channels but only three in English — plus the room squeeze and subway crowding guides miss.
@@ -346,6 +346,9 @@ The island: reservations, buses, and what closes when.
 
 - **[Hiring a Car With a Driver in Korea: What Is Legal and How to Tell](https://hanokdays.com/posts/hire-car-with-driver-korea/)**
   Hiring a car with a driver in Korea: the two lawful routes, the Article 34 exception for foreign renters, what plate letters show, and what to ask first.
+
+- **[What to Book Before Your Korea Trip, and When Booking Opens](https://hanokdays.com/posts/korea-what-to-book-before-trip/)**
+  What to book before a Korea trip this winter, what you can skip, and the exact KST time each booking opens: KTX, K-ETA, DMZ, Hallasan, palaces.
 
 ---
 
