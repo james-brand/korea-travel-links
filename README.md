@@ -58,8 +58,8 @@ Transit cards, trains and the apps that actually work in Korea.
 - **[Why Google Maps Doesn't Work in Korea — and What to Use Instead](https://hanokdays.com/posts/google-maps-korea-alternatives/)**
   Google Maps has no driving directions in Korea because of a map data export restriction.
 
-- **[Booking KTX: Refund Windows and the Standing-Seat Trade-off](https://hanokdays.com/posts/ktx-booking-guide/)**
-  KTX refund rules differ by weekday vs weekend, KR PASS moved to one select-pass tier in Dec 2025, and sold-out seats still let pass holders board standing.
+- **[How to Book KTX Now That SRT Is Part of It: App, Fares, Refunds](https://hanokdays.com/posts/ktx-booking-guide/)**
+  Book KTX in the Korail+ app after the SRT merger: two-month booking window, lower Seoul–Busan fare, free changes and a 10-minute no-penalty refund rule.
 
 ## Food & Drink
 
@@ -312,7 +312,7 @@ The island: reservations, buses, and what closes when.
   Jinhae Gunhangje 2026 edition: Navy bases open 28 Mar–5 Apr, last entry 15:30 on foot, free shuttles on four weekend days only. Checked Oct 2026.
 
 - **[Pyeongchang Trout Festival: What to Book Online, Hours, Dates](https://hanokdays.com/posts/pyeongchang-trout-festival-guide/)**
-  Pyeongchang Trout Festival, 2026 edition: only tent fishing books online, ticket sales close at 16:00, and 2026 opened 8 days late. 2027 dates not out yet.
+  Pyeongchang Trout Festival, 2026 edition: only tent fishing books online, ticket sales close at 16:00, and 2026 opened 8 days late. 2027: Jan 8 – Feb 9, provisional on the ice.
 
 - **[New Year Sunrise in Korea: Tour vs KTX to Jeongdongjin](https://hanokdays.com/posts/korea-new-year-sunrise-guide/)**
   New Year sunrise in Korea: no KTX reaches Jeongdongjin before sunrise, the 01:00 Seoul tour misses the midnight show, and Korail seats open 2 months ahead.
