@@ -3,7 +3,7 @@
 An index of guides from [Hanok Days](https://hanokdays.com) — English-language Korea travel information,
 checked against Korean-language sources (official notices, reservation systems, operator sites).
 
-> Last updated: 2026-12-26 — 110 guides
+> Last updated: 2026-12-26 — 112 guides
 
 ## Before You Go
 
@@ -352,6 +352,12 @@ The island: reservations, buses, and what closes when.
 
 - **[Winter Day Trips from Seoul: Closing Days and Last Ferries](https://hanokdays.com/posts/winter-day-trips-from-seoul/)**
   Winter day trips from Seoul, January-February 2027: when the DMZ and Hwaseong trolley close, Nami's last ferry, walk-up-only dates and Seollal.
+
+- **[Seoul to Everland: Bus 4105 vs Paid Shuttle vs Ticket Tour](https://hanokdays.com/posts/everland-shuttle-from-seoul/)**
+  Seoul to Everland for foreigners: Bus 4105 from Seoul Station, paid shuttles and ticket tours, compared by the one thing that matters, the ride home.
+
+- **[Incheon Airport Lounges: Matina vs SKYHUB and How Foreigners Buy a Pass](https://hanokdays.com/posts/incheon-airport-lounges/)**
+  Incheon Airport paid lounges for foreigners: Matina vs SKYHUB by terminal, 3-hour limit, showers, Korean-review waits, and how to buy a pass in advance.
 
 ---
 
